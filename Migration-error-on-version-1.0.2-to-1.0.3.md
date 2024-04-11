@@ -19,4 +19,4 @@
 - Go to the **Contracts** table
 - Enter a value for **UserAgreementId** for each contract
 
-Ensure the value for UserAgreementId is different for each contract
+You can put in your correct contract values or just do 0, 1, 2, 3 etc. and once the migrations have applied, edit each contract in AssetTrakr directly, just ensure they're all unique!
