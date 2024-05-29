@@ -1,7 +1,7 @@
 **Note**: This User Guide was created for v1.0.7 so some information may differ.
 
 # Installation and First Run
-Download the latest release and install AssetTrakr.  The default location is `C:\Program Files (x86)\Laim McKenzie\AssetTrakr`.
+Download the latest release and install AssetTrakr.  The default location is `C:\Program Files (x86)\Laim McKenzie\AssetTrakr` or `C:\Program Files (x86)\McKenzie Software\AssetTrakr`.
 
 Find and run **AssetTrakr.App.Migrator.exe** to create your SQLite Database, this will be saved in `C:\ProgramData\Laim\AssetTrakr\Database`.  Once your database is created, you can run **AssetTrakr.App.exe**, there should be a shortcut for this on your desktop if you selected it.
 
